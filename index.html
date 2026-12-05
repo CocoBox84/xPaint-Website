@@ -106,6 +106,27 @@
         float: left;
       }
 
+      @keyframes loopthis {
+        0% {
+          background-color: wheat;
+        }
+
+        50% {
+          background-color: white;
+        }
+
+        100% {
+          background-color: wheat;
+        }
+      }
+
+      .box-a {
+        animation-name: loopthis;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-timing-function: ease;
+      }
+
       /*
                 .Announcement {
                     background-color: wheat;
@@ -176,14 +197,16 @@
       </div>
       <div id="welcome">
 
-        <div id="intro" class="info-box" style="max-height: 300px !important; overflow: hidden !important; margin-top: 0px !important;">
-          <h2>xPaint.CocoInk.Ink -> Paint.CocoInk.Ink</h2>
+        <div id="intro" class="info-box Announcement box-a" style="max-height: 300px !important; overflow: hidden !important; margin-top: 0px !important;">
+          <h2>Paint.CocoInk.Ink -> Paint.CocoInk.Ink</h2>
           <p>
-            The xPaint website is currently being moved to the new Paint website!
+            The xPaint website has been moved to the new Paint website!
           </p>
           <h2><img src="//xpaint.cocoink.ink/xPaint Logo.png">
             <p style="display: inline-block; position: absolute;">&rarr;</p> <img style="margin-left: 35px;" src="//paint.cocoink.ink/Paint Logo.jpg">
           </h2>
+          <p>The website was moved on 12/5/2026, 3:21 AM.</p>
+          <p>Goodbye xPaint, hello <a href="//paint.cocoink.ink">Paint</a>!</p>
         </div>
 
         <div id="main-nav-box" class="navigation-box">
